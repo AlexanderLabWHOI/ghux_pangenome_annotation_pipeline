@@ -1,0 +1,27 @@
+genome_dir: genomes
+
+
+base_directory: /proj/omics/alexander/rhamilton/2023-braker/pipeline_steps/ehux_annotation_pipeline
+scratch_directory: /scratch/rayna.hamilton/
+
+ragtag_reference: /proj/omics/alexander/rhamilton/2023-braker/2023-renamed-april-rmdup-assemblies/RCC874_purged_rmdup_renamed.fa
+ragtag_reference_name: RCC874
+
+
+path_to_repeatmodeler_sif: /proj/omics/alexander/rhamilton/2023-braker/containers/dfam-tetools-latest.sif
+path_to_repeatmasker: /proj/omics/alexander/rhamilton/2023-braker/install/RepeatMasker/RepeatMasker
+rmblast_dir: /vortexfs1/home/rayna.hamilton/bin
+
+braker3_sif: /proj/omics/alexander/rhamilton/2023-braker/containers/braker3.sif
+busco_sif: /proj/omics/alexander/rhamilton/2023-braker/containers/busco_v5.4.7_cv1.sif
+protein_database: /proj/omics/alexander/rhamilton/2023-braker/pipeline_steps/ehux_annotation_pipeline/protein_datasets/orthodb.fa,/proj/omics/alexander/rhamilton/2023-braker/pipeline_steps/ehux_annotation_pipeline/protein_datasets/mmetsp.fa
+transcriptome_reads: short_reads/
+transcriptome_isoseq_reads: long_reads
+
+reference_transcriptome: /proj/omics/alexander/rhamilton/2023-braker/2023-renamed-april-rmdup-assemblies/Emihu2data/Emihu2_diploid_alltranscripts4proteome.fasta
+
+path_to_transdecoder: /proj/omics/alexander/rhamilton/2023-braker/install/TransDecoder/
+braker3_threads: 8
+other_repeatmodeler_params: --genomeSampleSizeMax 27000000
+
+eggnogmapper_data: /proj/omics/alexander/rhamilton/2023-braker/eggnogmapper/first_run_braker3/data/

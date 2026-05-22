@@ -1,0 +1,17 @@
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+  - default
+dependencies:
+  - bbmap=38.18=0
+  - bcftools=1.5=3
+  - blas=1.0=mkl
+  - hisat2=2.2.1=h87f3376_4
+  - minimap2=2.22=h5bf99c6_0
+  - perl=5.22.2.1=0
+  - perl-bioperl=1.6.924=4
+  - pysam
+  - python=3.6.7=h381d211_1004
+  - samtools=1.9=h10a08f8_12
+  - stringtie=2.1.7=h978d192_0

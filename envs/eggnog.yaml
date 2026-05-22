@@ -1,0 +1,12 @@
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+  - default
+dependencies:
+  - diamond==2.0.12
+  - python=3.7.12=hf930737_100_cpython
+  - pip:
+      - biopython==1.76
+      - eggnog-mapper==2.1.12
+      - numpy==1.21.6
