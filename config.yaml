@@ -1,27 +1,27 @@
-genome_dir: genomes
+genome_dir: genomes #folder location containing assembled genomes
 
 
-base_directory: /proj/omics/alexander/rhamilton/2023-braker/pipeline_steps/ehux_annotation_pipeline
-scratch_directory: /scratch/rayna.hamilton/
+base_directory: /proj/omics/alexander/rhamilton/2023-braker/pipeline_steps/ehux_annotation_pipeline #directory where the Snakefile is located that will be specified as the bound directory for container tools such as braker3
+scratch_directory: /scratch/rayna.hamilton/ #location to store sam files
 
-ragtag_reference: /proj/omics/alexander/rhamilton/2023-braker/2023-renamed-april-rmdup-assemblies/RCC874_purged_rmdup_renamed.fa
-ragtag_reference_name: RCC874
+ragtag_reference: /proj/omics/alexander/rhamilton/2023-braker/2023-renamed-april-rmdup-assemblies/RCC874_purged_rmdup_renamed.fa #reference genome for ragtag scaffolding
+ragtag_reference_name: RCC874 #custom reference genome name
 
 
-path_to_repeatmodeler_sif: /proj/omics/alexander/rhamilton/2023-braker/containers/dfam-tetools-latest.sif
-path_to_repeatmasker: /proj/omics/alexander/rhamilton/2023-braker/install/RepeatMasker/RepeatMasker
-rmblast_dir: /vortexfs1/home/rayna.hamilton/bin
+path_to_repeatmodeler_sif: /proj/omics/alexander/rhamilton/2023-braker/containers/dfam-tetools-latest.sif #location of repeatmodeler container
+path_to_repeatmasker: /proj/omics/alexander/rhamilton/2023-braker/install/RepeatMasker/RepeatMasker #location of repeatmasker executable
+rmblast_dir: /vortexfs1/home/rayna.hamilton/bin #repeatmasker freaks out if you don't specify the exact path of the rmblast executable
 
-braker3_sif: /proj/omics/alexander/rhamilton/2023-braker/containers/braker3.sif
-busco_sif: /proj/omics/alexander/rhamilton/2023-braker/containers/busco_v5.4.7_cv1.sif
-protein_database: /proj/omics/alexander/rhamilton/2023-braker/pipeline_steps/ehux_annotation_pipeline/protein_datasets/orthodb.fa,/proj/omics/alexander/rhamilton/2023-braker/pipeline_steps/ehux_annotation_pipeline/protein_datasets/mmetsp.fa
-transcriptome_reads: short_reads/
-transcriptome_isoseq_reads: long_reads
+braker3_sif: /proj/omics/alexander/rhamilton/2023-braker/containers/braker3.sif #location of braker3 container
+busco_sif: /proj/omics/alexander/rhamilton/2023-braker/containers/busco_v5.4.7_cv1.sif #location of busco container
+protein_database: /proj/omics/alexander/rhamilton/2023-braker/pipeline_steps/ehux_annotation_pipeline/protein_datasets/orthodb.fa,/proj/omics/alexander/rhamilton/2023-braker/pipeline_steps/ehux_annotation_pipeline/protein_datasets/mmetsp.fa #location of reference proteomes to use for braker3
+transcriptome_reads: short_reads/ #location of short-read transcriptome data
+transcriptome_isoseq_reads: long_reads #location of long-read transcriptome data
 
-reference_transcriptome: /proj/omics/alexander/rhamilton/2023-braker/2023-renamed-april-rmdup-assemblies/Emihu2data/Emihu2_diploid_alltranscripts4proteome.fasta
+reference_transcriptome: /proj/omics/alexander/rhamilton/2023-braker/2023-renamed-april-rmdup-assemblies/Emihu2data/Emihu2_diploid_alltranscripts4proteome.fasta #reference assembled transcripts for your organism of interest
 
-path_to_transdecoder: /proj/omics/alexander/rhamilton/2023-braker/install/TransDecoder/
-braker3_threads: 8
-other_repeatmodeler_params: --genomeSampleSizeMax 27000000
+path_to_transdecoder: /proj/omics/alexander/rhamilton/2023-braker/install/TransDecoder/ #folder where TransDecoder is installed
+braker3_threads: 8 #may need to take this down to 1 for very fragmented genomes which sometimes crash multithreaded braker3
+other_repeatmodeler_params: --genomeSampleSizeMax 27000000 #may not always be necessary, but sometimes playing with this parameter prevents repeatmodeler crashes
 
-eggnogmapper_data: /proj/omics/alexander/rhamilton/2023-braker/eggnogmapper/first_run_braker3/data/
+eggnogmapper_data: /proj/omics/alexander/rhamilton/2023-braker/eggnogmapper/first_run_braker3/data/ #folder containing eggnogmapper database e.g. eggnog.db
