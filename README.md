@@ -1,6 +1,6 @@
-# Gephyrocapsa huxleyi gene prediction pipeline
+# *Gephyrocapsa huxleyi* gene prediction pipeline
 
-This repository specifies a snakemake pipeline used in the Alexander lab for gene prediction of several genomes in the genus Gephyrocapsa. It integrates evidence from a reference same-genus transcriptome, a eukaryotic protein database, as well as both short- and long-read sequencing data.  Running this pipeline requires the following steps:
+This repository specifies a snakemake pipeline used in the Alexander lab for gene prediction of several genomes in the genus *Gephyrocapsa*. It integrates evidence from a reference same-genus transcriptome, a eukaryotic protein database, as well as both short- and long-read sequencing data.  Running this pipeline requires the following steps:
 
 * Assemble any eukaryotic genomes of interest, for example using SPAdes
 * Download short- and long-read transcriptome sequencing data specific to your organism of interest
